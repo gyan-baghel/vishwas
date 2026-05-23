@@ -4,29 +4,29 @@ Welcome to your ultimate, exam-oriented revision hub! This repository is designe
 
 ## Physics
 
-| Chapter                      | Key Focus Area                                             | Guide Link                                   |
-| :--------------------------- | :--------------------------------------------------------- | :------------------------------------------- |
-| Kinematics                | Inclined Projectiles, 2D Relative, Closest Approach        | [View Guide](physics/KINAMATICS.md)          |
-| Laws of Motion & Friction | Pseudo Force, Wedge Constraint, Block-on-Block Friction    | [View Guide](physics/MOTION-AND-FRICTION.md) |
-| Work, Power & Energy      | Vertical Circular Motion, Potential Energy Curves ($U(x)$) | _Pending_                                    |
-| Rotational Dynamics       | ICOR, Rolling on Inclines, Angular Momentum Collision      | _Pending_                                    |
-| Gravitation               | Kepler's Eccentricity, Multi-body Escape Velocities        | _Pending_                                    |
-| Electrostatics            | Concentric Shells, Cavity Fields, Sphere Self-Energy       | _Pending_                                    |
-| Current Electricity       | Potentiometer Corrections, Transient RC Circuits           | _Pending_                                    |
-| Modern Physics            | Successive Radioactive Decay, Atomic Recoil Spectrum       | _Pending_                                    |
+| Chapter                   | Key Focus Area                                             | Guide Link                                            |
+| :------------------------ | :--------------------------------------------------------- | :---------------------------------------------------- |
+| Kinematics                | Inclined Projectiles, 2D Relative, Closest Approach        | [View Guide](formulas/physics/KINAMATICS.md)          |
+| Laws of Motion & Friction | Pseudo Force, Wedge Constraint, Block-on-Block Friction    | [View Guide](formulas/physics/MOTION-AND-FRICTION.md) |
+| Work, Power & Energy      | Vertical Circular Motion, Potential Energy Curves ($U(x)$) | [View Guide](formulas/physics/WORK-POWER-ENERGY.md)   |
+| Rotational Dynamics       | ICOR, Rolling on Inclines, Angular Momentum Collision      | _Pending_                                             |
+| Gravitation               | Kepler's Eccentricity, Multi-body Escape Velocities        | _Pending_                                             |
+| Electrostatics            | Concentric Shells, Cavity Fields, Sphere Self-Energy       | _Pending_                                             |
+| Current Electricity       | Potentiometer Corrections, Transient RC Circuits           | _Pending_                                             |
+| Modern Physics            | Successive Radioactive Decay, Atomic Recoil Spectrum       | _Pending_                                             |
 
 ### Chemistry
 
-| Chapter                   | Key Focus Area                                               | Guide Link |
-| :------------------------ | :----------------------------------------------------------- | :--------- |
-| Chemical Bonding       | Heteronuclear MOT, Bent's Rule, Synergic Bonding             | _Pending_  |
-| Coordination Compounds | CFSE Calculation, Jahn-Teller, Isomer Count Shortcuts        | _Pending_  |
-| Thermodynamics         | Adiabatic Work (Reversible vs. Irreversible), Entropy Mixing | _Pending_  |
-| Chemical Kinetics      | Parallel/Sequential First-Order Reactions, Arrhenius         | _Pending_  |
-| Ionic Equilibrium      | Weak Salt Hydrolysis, Common Ion Buffer Capacity             | _Pending_  |
-| Aldehydes & Ketones    | Named Mechanisms (Aldol, Cannizzaro, Beckmann)               | _Pending_  |
-| GOC & Isomerism        | Acidic Strength (SIR/SIP), Optical Isomerism (Allenes)       | _Pending_  |
-| d- & f-Block Elements  | Lanthanoid Contraction, pH-dependent Redox Actions           | _Pending_  |
+| Chapter                | Key Focus Area                                               | Guide Link                                                 |
+| :--------------------- | :----------------------------------------------------------- | :--------------------------------------------------------- |
+| Chemical Bonding       | Heteronuclear MOT, Bent's Rule, Synergic Bonding             | [View Guide](formulas/chemistry/CHEMICAL-BONDING.md)       |
+| Coordination Compounds | CFSE Calculation, Jahn-Teller, Isomer Count Shortcuts        | [View Guide](formulas/chemistry/COORDINATION-COMPOUNDS.md) |
+| Thermodynamics         | Adiabatic Work (Reversible vs. Irreversible), Entropy Mixing | _Pending_                                                  |
+| Chemical Kinetics      | Parallel/Sequential First-Order Reactions, Arrhenius         | _Pending_                                                  |
+| Ionic Equilibrium      | Weak Salt Hydrolysis, Common Ion Buffer Capacity             | _Pending_                                                  |
+| Aldehydes & Ketones    | Named Mechanisms (Aldol, Cannizzaro, Beckmann)               | _Pending_                                                  |
+| GOC & Isomerism        | Acidic Strength (SIR/SIP), Optical Isomerism (Allenes)       | _Pending_                                                  |
+| d- & f-Block Elements  | Lanthanoid Contraction, pH-dependent Redox Actions           | _Pending_                                                  |
 
 ---
 
